@@ -1,0 +1,13 @@
+# Personal files: never commit (they hold your Worker key / your own numbers)
+config.json
+manual.json
+phone-setup.txt
+AI Usage.js
+last_run.log
+
+# Tooling
+__pycache__/
+*.pyc
+.wrangler/
+node_modules/
+.DS_Store

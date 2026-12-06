@@ -1,0 +1,10 @@
+{
+  "_help": "Numbers for things that can't be read automatically. percent = 0-100, resets_at = YYYY-MM-DD. Leave a tool at 0 to hide it.",
+  "limits": {
+    "grok":   { "percent": 0, "resets_at": "" },
+    "cursor": { "percent": 0, "resets_at": "" }
+  },
+  "tools": {
+    "cursor": { "total": 0, "peak": 0, "streak": 0 }
+  }
+}

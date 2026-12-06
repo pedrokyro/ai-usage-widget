@@ -1,0 +1,10 @@
+# Cloudflare settings for the Worker. install.sh makes its own copy of this file
+# (in ~/.ai-usage-widget/worker/) with your Worker name and storage id filled in,
+# so this one stays a clean template.
+name = "ai-usage-widget"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[[kv_namespaces]]
+binding = "USAGE"
+id = "KV_ID_HERE"
